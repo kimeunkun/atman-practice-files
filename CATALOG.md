@@ -56,6 +56,7 @@
 | 06 | 6편 · 레이아웃 — 확인용 격자 · 세로 자르기 가이드 · 정리 이미지 | — | [ai-course-ep06-v1.zip](https://github.com/kimeunkun/atman-practice-files/releases/download/ai-course-ep06-v1/ai-course-ep06-v1.zip) |
 | 07 | 7편 · AI한테 '오래된 거실'이라고만 쓰면 생기는 일 — 미장센 표 템플릿 · 시험 프롬프트 원문 · 공간 시트 예시 | — | [ai-course-ep07-v1.zip](https://github.com/kimeunkun/atman-practice-files/releases/download/ai-course-ep07-v1/ai-course-ep07-v1.zip) |
 | 08 | 8편 · AI한테 '슬픈 장면'이라고만 쓰면 생기는 일 — 색 한 줄 템플릿 · 시험 프롬프트 원문 · 컬러 스크립트 시트 | — | [ai-course-ep08-v1.zip](https://github.com/kimeunkun/atman-practice-files/releases/download/ai-course-ep08-v1/ai-course-ep08-v1.zip) |
+| 09 | 9편 · AI한테 '걸어간다'라고만 쓰면 생기는 일 — 동선 한 줄 템플릿 · 시험 프롬프트 원문 · 평면도 시트 | — | [ai-course-ep09-v1.zip](https://github.com/kimeunkun/atman-practice-files/releases/download/ai-course-ep09-v1/ai-course-ep09-v1.zip) |
 
 <a id="blender-basics"></a>
 ## 블렌더 무료 실무 입문
